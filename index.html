@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>หน้าแรก | วรากร รตโนภาส - Student Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['"IBM Plex Sans Thai"','sans-serif']}}}}</script>
+<style>html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){*{transition:none!important}}</style>
+</head>
+<body class="font-sans text-slate-700 bg-sky-50/60 antialiased">
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-blue-100">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-blue-900 text-lg">วรากร <span class="font-light">รตโนภาส</span></a>
+    <!-- เมนูด้านบนขวา -->
+    <nav class="hidden md:flex items-center gap-1">
+<a href="index.html" class="px-4 py-2 rounded-full text-sm font-medium transition bg-blue-700 text-white">หน้าแรก</a>
+<a href="about.html" class="px-4 py-2 rounded-full text-sm font-medium transition text-slate-600 hover:text-blue-700 hover:bg-blue-100">ประวัติ</a>
+<a href="projects.html" class="px-4 py-2 rounded-full text-sm font-medium transition text-slate-600 hover:text-blue-700 hover:bg-blue-100">ผลงาน</a>
+<a href="activities.html" class="px-4 py-2 rounded-full text-sm font-medium transition text-slate-600 hover:text-blue-700 hover:bg-blue-100">กิจกรรม</a>
+<a href="contact.html" class="px-4 py-2 rounded-full text-sm font-medium transition text-slate-600 hover:text-blue-700 hover:bg-blue-100">ติดต่อ</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden p-2 text-blue-900" aria-label="เปิดเมนู">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden px-5 pb-4 bg-white border-t border-blue-100">
+<a href="index.html" class="block px-4 py-3 rounded-lg text-sm font-medium transition bg-blue-700 text-white">หน้าแรก</a>
+<a href="about.html" class="block px-4 py-3 rounded-lg text-sm font-medium transition text-slate-600 hover:text-blue-700 hover:bg-blue-100">ประวัติ</a>
+<a href="projects.html" class="block px-4 py-3 rounded-lg text-sm font-medium transition text-slate-600 hover:text-blue-700 hover:bg-blue-100">ผลงาน</a>
+<a href="activities.html" class="block px-4 py-3 rounded-lg text-sm font-medium transition text-slate-600 hover:text-blue-700 hover:bg-blue-100">กิจกรรม</a>
+<a href="contact.html" class="block px-4 py-3 rounded-lg text-sm font-medium transition text-slate-600 hover:text-blue-700 hover:bg-blue-100">ติดต่อ</a>
+  </nav>
+</header>
+<main>
+
+<!-- ===== HERO ===== -->
+<section class="max-w-6xl mx-auto px-5 pt-12 md:pt-20 grid md:grid-cols-2 gap-12 items-center">
+  <div>
+    <p class="text-blue-700 font-medium">Student Portfolio | TCAS รอบ Portfolio</p>
+    <h1 class="mt-3 text-4xl md:text-6xl font-bold text-blue-950 leading-tight">วรากร<br>รตโนภาส</h1>
+    <p class="mt-5 text-lg text-slate-600 max-w-md leading-relaxed">นักเรียนชั้นมัธยมศึกษาปีที่ 6 โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา สนใจเรียนต่อ <strong class="text-blue-900">คณะมนุษยยศาสตร์</strong></p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="projects.html" class="bg-blue-700 hover:bg-blue-800 text-white font-medium px-6 py-3 rounded-full transition">ดูผลงาน</a>
+      <a href="contact.html" class="bg-white border border-blue-300 text-blue-800 hover:bg-blue-50 font-medium px-6 py-3 rounded-full transition">ติดต่อฉัน</a>
+    </div>
+  </div>
+  <div class="relative max-w-sm mx-auto md:ml-auto w-full">
+    <div class="absolute -bottom-4 -right-4 w-full h-full rounded-t-[999px] rounded-b-3xl bg-sky-300"></div>
+    <!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: image/picture-1.jpg -->
+    <img src="image/picture-1.jpg" alt="รูปโปรไฟล์ วรากร รตโนภาส" class="relative w-full aspect-[4/5] object-cover rounded-t-[999px] rounded-b-3xl">
+  </div>
+</section>
+
+<!-- ===== ผลงานเด่น ===== -->
+<section class="max-w-6xl mx-auto px-5 mt-24">
+  <div class="flex items-end justify-between mb-8">
+    <h2 class="text-2xl md:text-3xl font-bold text-blue-950">ผลงานเด่น</h2>
+    <a href="projects.html" class="text-blue-700 font-medium hover:underline">ดูผลงานทั้งหมด</a>
+  </div>
+  <div class="grid gap-6 md:grid-cols-3">
+    <article class="project-card group bg-white rounded-2xl overflow-hidden border border-blue-100 flex flex-col" data-cat="academic" data-title="แอปพลิเคชันจัดการเวลาอ่านหนังสือ" data-desc="พัฒนาด้วย HTML, CSS และ JavaScript เพื่อช่วยเพื่อนในห้องวางแผนการอ่านหนังสือ มีระบบเตือนและสรุปเวลาที่ใช้ต่อวิชา มีผู้ใช้ทดลองใช้ 40 คน และผลสำรวจพบว่าเกือบทุกคนอ่านตามแผนได้มากขึ้น" data-img="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=80" data-tag="วิชาการ">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงาน: images/project1.jpg -->
+      <img src="image/my picture 3.jpg" alt="แอปพลิเคชันจัดการเวลาอ่านหนังสือ" class="w-full aspect-video object-cover" loading="lazy">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="self-start text-xs font-medium text-blue-700 bg-blue-100 rounded-full px-3 py-1">วิชาการ</span>
+        <h3 class="mt-3 font-semibold text-blue-950 text-lg">ซ้อมกีฬาสี 2569&nbsp;</h3>
+        <p class="mt-1 text-sm text-slate-600 flex-1">แอปเว็บช่วยวางแผนตารางอ่านหนังสือสอบ</p>
+        <button class="open-modal mt-4 self-start text-sm font-medium text-blue-700 hover:text-blue-900 underline underline-offset-4">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="project-card group bg-white rounded-2xl overflow-hidden border border-blue-100 flex flex-col" data-cat="academic" data-title="โครงงานวิทยาศาสตร์: น้ำยาล้างจานจากเปลือกส้ม" data-desc="โครงงานวิทยาศาสตร์ที่ศึกษาสารสกัดจากเปลือกส้มเพื่อลดการใช้สารเคมี มีการออกแบบการทดลอง เก็บข้อมูลซ้ำ 3 รอบ และนำเสนอผลในงานวันวิทยาศาสตร์ของโรงเรียน" data-img="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1400&q=80" data-tag="วิชาการ">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงาน: images/project2.jpg -->
+      <img src="image/my picture 2.jpg" loading="lazy">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="self-start text-xs font-medium text-blue-700 bg-blue-100 rounded-full px-3 py-1">วิชาการ</span>
+        <h3 class="mt-3 font-semibold text-blue-950 text-lg">ทำเวรวันศุกร์ 06/11/69</h3>
+        <p class="mt-1 text-sm text-slate-600 flex-1">ทดลองประสิทธิภาพการทำความสะอาดเทียบกับสูตรทั่วไป</p>
+        <button class="open-modal mt-4 self-start text-sm font-medium text-blue-700 hover:text-blue-900 underline underline-offset-4">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="project-card group bg-white rounded-2xl overflow-hidden border border-blue-100 flex flex-col" data-cat="academic" data-title="การวิเคราะห์ข้อมูลคุณภาพอากาศในกรุงเทพฯ" data-desc="รวบรวมข้อมูลเปิดของค่า PM2.5 ย้อนหลัง 1 ปี วิเคราะห์ตามช่วงเดือนและเขตพื้นที่ แล้วสรุปเป็นอินโฟกราฟิกและข้อเสนอแนะสำหรับนักเรียน" data-img="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=80" data-tag="วิชาการ">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงาน: images/project3.jpg -->
+      <img src="image/my picture 4.jpg" loading="lazy">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="self-start text-xs font-medium text-blue-700 bg-blue-100 rounded-full px-3 py-1">วิชาการ</span>
+        <h3 class="mt-3 font-semibold text-blue-950 text-lg">ทำเวรวันศุกร์ 27/11/69</h3>
+        <p class="mt-1 text-sm text-slate-600 flex-1">ใช้ Python และกราฟแสดงแนวโน้มค่า PM2.5</p>
+        <button class="open-modal mt-4 self-start text-sm font-medium text-blue-700 hover:text-blue-900 underline underline-offset-4">ดูรายละเอียด</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ===== MODAL ===== -->
+<div id="modal" class="hidden fixed inset-0 z-50 bg-blue-950/80 p-4 overflow-y-auto" role="dialog" aria-modal="true">
+  <div class="bg-white rounded-2xl max-w-2xl mx-auto my-8 overflow-hidden">
+    <img id="mImg" src="" alt="" class="w-full aspect-video object-cover">
+    <div class="p-6">
+      <span id="mTag" class="text-xs font-medium text-blue-700 bg-blue-100 rounded-full px-3 py-1"></span>
+      <h3 id="mTitle" class="mt-3 text-xl font-bold text-blue-950"></h3>
+      <p id="mDesc" class="mt-2 text-slate-600 leading-relaxed"></p>
+      <button id="mClose" class="mt-6 bg-blue-700 hover:bg-blue-800 text-white px-5 py-2 rounded-full">ปิด</button>
+    </div>
+  </div>
+</div>
+
+</main>
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-blue-950 text-blue-100 mt-20">
+  <div class="max-w-6xl mx-auto px-5 py-10 grid gap-6 md:grid-cols-3 text-sm">
+    <div><p class="text-white font-semibold text-base">วรากร รตโนภาส</p><p class="mt-2 text-blue-200">โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา<br>Portfolio สำหรับ TCAS</p></div>
+    <div class="flex flex-col gap-1"><a href="index.html" class="hover:text-white">หน้าแรก</a><a href="about.html" class="hover:text-white">ประวัติ</a><a href="projects.html" class="hover:text-white">ผลงาน</a><a href="activities.html" class="hover:text-white">กิจกรรม</a><a href="contact.html" class="hover:text-white">ติดต่อ</a></div>
+    <div><p>worakorn.r@example.com</p><p>081-234-5678</p><p class="mt-4 text-blue-300">&copy; 2026 วรากร รตโนภาส</p></div>
+  </div>
+</footer>
+<script>
+// เมนูมือถือ
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));
+// ถ้ารูปโหลดไม่ได้ ให้แสดงกรอบสีฟ้าแทน (กันรูปแตก)
+const FALLBACK='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#dbeafe"/><text x="50%" y="50%" fill="#1d4ed8" font-size="28" text-anchor="middle" font-family="sans-serif">รูปภาพตัวอย่าง</text></svg>');
+document.querySelectorAll('img').forEach(i=>i.addEventListener('error',()=>{if(i.src!==FALLBACK)i.src=FALLBACK;}));
+
+const modal=document.getElementById('modal');
+document.querySelectorAll('.open-modal').forEach(b=>b.addEventListener('click',()=>{
+  const c=b.closest('.project-card');
+  document.getElementById('mImg').src=c.dataset.img;
+  document.getElementById('mTitle').textContent=c.dataset.title;
+  document.getElementById('mDesc').textContent=c.dataset.desc;
+  document.getElementById('mTag').textContent=c.dataset.tag;
+  modal.classList.remove('hidden');
+}));
+const closeM=()=>modal.classList.add('hidden');
+document.getElementById('mClose').addEventListener('click',closeM);
+modal.addEventListener('click',e=>{if(e.target===modal)closeM();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM();});
+</script>
+</body>
+</html>
